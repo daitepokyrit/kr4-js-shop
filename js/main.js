@@ -262,12 +262,13 @@ if (accountForm) {
 }
 // Local demo chat with a small FAQ; it does not send messages to a server.
 if (!document.querySelector('.chat-panel')) {
-    document.body.insertAdjacentHTML('beforeend', `<button class="chat-launch" type="button" aria-label="Открыть чат" aria-controls="chat-panel" aria-expanded="false">✉</button><section class="chat-panel" id="chat-panel" role="dialog" aria-labelledby="chat-title" aria-hidden="true"><div class="chat-head"><div><strong id="chat-title">PACE · поддержка</strong><small>Демо чат магазина</small></div><button class="chat-close" type="button" aria-label="Закрыть чат">×</button></div><div class="chat-messages" aria-live="polite"><div class="chat-message">Привет! Подскажу по моделям, размерам и часам работы.</div></div><form class="chat-form"><label class="sr-only" for="chat-input">Ваше сообщение</label><input id="chat-input" placeholder="Напишите вопрос…" required maxlength="300"><button type="submit" aria-label="Отправить сообщение">↑</button></form></section>`);
+    document.body.insertAdjacentHTML('beforeend', `<button class="chat-launch" type="button" aria-label="Открыть чат" aria-controls="chat-panel" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-1-2V6a2 2 0 0 1 2-2Z"/><path d="M7 9h10M7 13h7"/></svg></button><section class="chat-panel" id="chat-panel" role="dialog" aria-labelledby="chat-title" aria-hidden="true"><div class="chat-head"><div><strong id="chat-title">PACE · поддержка</strong><small>Демо чат магазина</small></div><button class="chat-close" type="button" aria-label="Закрыть чат">×</button></div><div class="chat-messages" aria-live="polite"><div class="chat-message">Привет! Подскажу по моделям, размерам и часам работы.</div></div><form class="chat-form"><label class="sr-only" for="chat-input">Ваше сообщение</label><input id="chat-input" placeholder="Напишите вопрос…" required maxlength="300"><button type="submit" aria-label="Отправить сообщение">↑</button></form></section>`);
     const launch = document.querySelector('.chat-launch');
     const panel = document.querySelector('.chat-panel');
     const chatForm = document.querySelector('.chat-form');
     const chatInput = chatForm.querySelector('input');
     const messages = document.querySelector('.chat-messages');
+    const closeButton = panel.querySelector('.chat-close');
     const addMessage = (text, who = '') => {
         const item = document.createElement('div');
         item.className = `chat-message ${who}`.trim();
@@ -287,9 +288,9 @@ if (!document.querySelector('.chat-panel')) {
         panel.setAttribute('aria-hidden', String(!open));
         launch.setAttribute('aria-expanded', String(open));
         if (open)
-            chatInput.focus();
+            closeButton.focus();
     });
-    document.querySelector('.chat-close').addEventListener('click', closeChat);
+    closeButton.addEventListener('click', closeChat);
     panel.addEventListener('keydown', event => {
         if (event.key === 'Escape')
             closeChat();

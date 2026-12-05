@@ -240,3 +240,41 @@
         animation-duration:.01ms!important
     }
 }
+
+@media (max-width: 767px) {
+    .product-detail > *,
+    .order-layout > *,
+    .account-layout > *,
+    .footer-grid > * {
+        min-width: 0;
+    }
+
+    .footer-bottom {
+        flex-wrap: wrap;
+        padding-inline-end: 58px;
+    }
+
+    .site-nav.is-open {
+        max-height: calc(100dvh - 76px);
+        overflow-y: auto;
+    }
+}
+
+@media (max-width: 479px) {
+    .chat-launch {
+        right: calc(12px + env(safe-area-inset-right, 0px));
+        bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+        width: 48px;
+        height: 48px;
+    }
+
+    .chat-panel {
+        --chat-bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+        right: calc(12px + env(safe-area-inset-right, 0px));
+        width: min(350px, calc(100vw - 24px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)));
+    }
+
+    .chat-head {
+        padding: 8px 12px;
+    }
+}
