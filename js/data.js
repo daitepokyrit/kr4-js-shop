@@ -14,6 +14,7 @@ window.PACE_PRODUCTS = [
         fit: 'Стандартная',
         sizes: [38, 39, 40, 41, 42, 43],
         image: 'images/real/adidas-samba-og.jpg',
+        imageAlt: 'Чёрные adidas Samba OG с кремовыми полосками и коричневой подошвой, вид сбоку',
         description: 'Легендарная низкопрофильная модель adidas с кожаным верхом, усиленным носком и резиновой подошвой. Подойдёт для повседневных городских образов.'
     },
     {
@@ -31,6 +32,7 @@ window.PACE_PRODUCTS = [
         fit: 'Стандартная',
         sizes: [38, 39, 40, 41, 42],
         image: 'images/real/adidas-handball-spezial.jpg',
+        imageAlt: 'Коричневые adidas Handball Spezial с белыми полосками, вид сбоку',
         description: 'Модель Spezial появилась как обувь для гандбола и стала повседневной классикой. В этом макете показана коричневая расцветка Craft Ochre / Cream White / Dusky Bronze.'
     },
     {
@@ -48,6 +50,7 @@ window.PACE_PRODUCTS = [
         fit: 'Стандартная',
         sizes: [38, 39, 40, 41, 42, 43],
         image: 'images/real/adidas-superstar-ii.jpg',
+        imageAlt: 'Чёрные adidas Superstar II с белым носком и металлическими заклёпками на полосках, вид сбоку',
         description: 'Узнаваемая модель Superstar II с формованным резиновым носком-ракушкой и фирменными тремя полосками.'
     },
     {
@@ -65,6 +68,7 @@ window.PACE_PRODUCTS = [
         fit: 'Стандартная',
         sizes: [39, 40, 41, 42, 43, 44],
         image: 'images/real/hoka-clifton-10.jpg',
+        imageAlt: 'Белые HOKA Clifton 10 с чёрным логотипом и тонкой чёрной линией на подошве, вид сбоку',
         description: 'Лёгкая ежедневная беговая модель HOKA с дышащим жаккардовым верхом и мягкой амортизацией. Подходит также для длительных прогулок.'
     },
     {
@@ -82,6 +86,7 @@ window.PACE_PRODUCTS = [
         fit: 'Стандартная',
         sizes: [39, 40, 41, 42, 43, 44],
         image: 'images/real/hoka-bondi-9.jpg',
+        imageAlt: 'Белые HOKA Bondi 9 с чёрными шнурками и толстой изогнутой подошвой, вид сбоку',
         description: 'Самая мягкая дорожная модель в линейке Bondi: высокая подошва, формованный задник и сетчатый верх для ежедневных пробежек и ходьбы.'
     },
     {
@@ -99,6 +104,7 @@ window.PACE_PRODUCTS = [
         fit: 'Фиксирующая',
         sizes: [39, 40, 41, 42, 43, 44],
         image: 'images/real/hoka-speedgoat-6.jpg',
+        imageAlt: 'Тёмно-синие HOKA Speedgoat 6 с салатовым логотипом и рельефным протектором, вид сбоку',
         description: 'Трейловая модель для рельефных маршрутов: цепкая подошва с выраженными грунтозацепами, защитный носок и фиксирующая посадка.'
     }
 ];

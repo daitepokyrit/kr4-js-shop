@@ -1436,3 +1436,28 @@ a {
 .cart-item h2, .cart-item p { margin: 5px 0 }
 .cart-total { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 24px }
 @media (max-width: 560px) { .cart-item { flex-wrap: wrap } .cart-total { align-items: flex-start; flex-direction: column } }
+
+.product-price {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 8px;
+}
+
+.product-price-original,
+.product-price-discount {
+    font-size: .8rem;
+    white-space: nowrap;
+}
+
+.product-price-original {
+    color: #595e59;
+}
+
+.product-price-discount {
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: #fce9e1;
+    color: #8a331a;
+    font-weight: 700;
+}
