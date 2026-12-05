@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="ru">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,12 +11,15 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
 </head>
+
 <body>
     <a class="skip-link" href="#main">Перейти к основному содержимому</a>
     <header class="site-header">
         <div class="container header-inner">
-            <a class="brand" href="index.html" aria-label="PACE — главная"><span class="brand-mark">P/</span><span>PACE<span class="brand-dot">.</span></span></a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню"><span></span><span></span></button>
+            <a class="brand" href="index.html" aria-label="PACE — главная"><span
+                    class="brand-mark">P/</span><span>PACE<span class="brand-dot">.</span></span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
+                aria-label="Открыть меню"><span></span><span></span></button>
             <nav class="site-nav" id="site-nav" aria-label="Главная навигация">
                 <a href="index.html">Главная</a>
                 <a href="catalog.html">Каталог</a>
@@ -50,24 +54,30 @@
                 <form class="order-form" id="orderForm" novalidate>
                     <div class="form-group">
                         <label for="customerName">Имя</label>
-                        <input class="field-control" id="customerName" aria-describedby="customerName-error" name="name" autocomplete="name" required minlength="2" placeholder="Например, Анна">
-                        <small class="error-message" role="alert" id="customerName-error">Введите имя не короче двух символов.</small>
+                        <input class="field-control" id="customerName" aria-describedby="customerName-error" name="name"
+                            autocomplete="name" required minlength="2" placeholder="Например, Анна">
+                        <small class="error-message" role="alert" id="customerName-error">Введите имя не короче двух
+                            символов.</small>
                     </div>
                     <div class="form-group">
                         <label for="customerPhone">Телефон</label>
-                        <input class="field-control" id="customerPhone" aria-describedby="customerPhone-error" name="phone" type="tel" autocomplete="tel" required placeholder="+7 (___) ___-__-__">
-                        <small class="error-message" role="alert" id="customerPhone-error">Укажите номер телефона.</small>
+                        <input class="field-control" id="customerPhone" aria-describedby="customerPhone-error"
+                            name="phone" type="tel" autocomplete="tel" required placeholder="+7 (___) ___-__-__">
+                        <small class="error-message" role="alert" id="customerPhone-error">Укажите номер
+                            телефона.</small>
                     </div>
                     <div class="form-group">
                         <label for="shoeChoice">Модель</label>
-                        <select class="field-control" id="shoeChoice" aria-describedby="shoeChoice-error" name="shoe" required>
+                        <select class="field-control" id="shoeChoice" aria-describedby="shoeChoice-error" name="shoe"
+                            required>
                             <option value="">Выберите кроссовки</option>
                         </select>
                         <small class="error-message" role="alert" id="shoeChoice-error">Выберите модель.</small>
                     </div>
                     <div class="form-group">
                         <label for="shoeSize">Размер</label>
-                        <select class="field-control" id="shoeSize" aria-describedby="shoeSize-error" name="size" required>
+                        <select class="field-control" id="shoeSize" aria-describedby="shoeSize-error" name="size"
+                            required>
                             <option value="">Выберите размер</option>
                         </select>
                         <small class="error-message" role="alert" id="shoeSize-error">Выберите размер.</small>
@@ -81,13 +91,19 @@
                     </fieldset>
                     <div class="form-group form-wide">
                         <label for="orderComment">Комментарий <span>(необязательно)</span></label>
-                        <textarea class="field-control" id="orderComment" name="comment" rows="3" placeholder="Например, нужна консультация по размеру"></textarea>
+                        <textarea class="field-control" id="orderComment" name="comment" rows="3"
+                            placeholder="Например, нужна консультация по размеру"></textarea>
                     </div>
-                    <label class="consent form-wide"><input type="checkbox" id="consent" aria-describedby="consent-error" required><span>Я согласен(на), чтобы со мной связались по заявке.</span></label>
-                    <small class="error-message form-wide" role="alert" id="consent-error">Подтвердите согласие перед отправкой заявки.</small>
-                    <button class="button button-dark form-wide" type="submit">Отправить заявку <span aria-hidden="true">→</span></button>
+                    <label class="consent form-wide"><input type="checkbox" id="consent"
+                            aria-describedby="consent-error" required><span>Я согласен(на), чтобы со мной связались по
+                            заявке.</span></label>
+                    <small class="error-message form-wide" role="alert" id="consent-error">Подтвердите согласие перед
+                        отправкой заявки.</small>
+                    <button class="button button-dark form-wide" type="submit">Отправить заявку <span
+                            aria-hidden="true">→</span></button>
                     <p class="form-note form-wide">Учебная форма: заявка показывается только в этом браузере.</p>
-                    <div class="form-success form-wide" id="formSuccess" role="status" hidden>Заявка подготовлена. Спасибо!</div>
+                    <div class="form-success form-wide" id="formSuccess" role="status" hidden>Заявка подготовлена.
+                        Спасибо!</div>
                 </form>
             </div>
         </section>
@@ -95,20 +111,25 @@
     <footer class="site-footer">
         <div class="container footer-grid">
             <div class="footer-about">
-                <a class="brand footer-brand" href="index.html"><span class="brand-mark">P/</span><span>PACE<span class="brand-dot">.</span></span></a>
+                <a class="brand footer-brand" href="index.html"><span class="brand-mark">P/</span><span>PACE<span
+                            class="brand-dot">.</span></span></a>
                 <p>Кроссовки для движения в своём ритме. Подбираем пары для города, прогулок и тренировок.</p>
                 <a class="footer-more" href="about.html">Подробнее о магазине →</a>
             </div>
             <div class="footer-details">
                 <h2>Магазин</h2>
-                <p class="demo-address"><strong>Адрес</strong><br>Москва, ул. Тверская, 7 <small>Учебный адрес макета</small></p>
+                <p class="demo-address"><strong>Адрес</strong><br>Москва, ул. Тверская, 7 <small>Учебный адрес
+                        макета</small></p>
                 <p><strong>Номер телефона</strong><br><a href="tel:+79861111111">+7 (986) 111-11-11</a></p>
                 <p><strong>Часы работы</strong><br>Пн–Сб, 10:00–20:00</p>
             </div>
             <div class="footer-map">
                 <h2>Мы на карте</h2>
-                <iframe title="Демонстрационная точка магазина PACE на Яндекс Картах" src="https://yandex.ru/map-widget/v1/?ll=37.6058%2C55.7602&z=15&mode=search&text=Москва%2C%20улица%20Тверская%2C%207" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                <a href="https://yandex.ru/maps/?ll=37.6058%2C55.7602&z=15&text=Москва%2C%20улица%20Тверская%2C%207" target="_blank" rel="noopener noreferrer">Открыть Яндекс Карты ↗</a>
+                <iframe title="Демонстрационная точка магазина PACE на Яндекс Картах"
+                    src="https://yandex.ru/map-widget/v1/?ll=37.6058%2C55.7602&z=15&mode=search&text=Москва%2C%20улица%20Тверская%2C%207"
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <a href="https://yandex.ru/maps/?ll=37.6058%2C55.7602&z=15&text=Москва%2C%20улица%20Тверская%2C%207"
+                    target="_blank" rel="noopener noreferrer">Открыть Яндекс Карты ↗</a>
             </div>
             <div class="footer-bottom">
                 <span>© 2026 PACE · Все права защищены</span>
@@ -119,4 +140,5 @@
     <script defer src="js/data.js"></script>
     <script defer src="js/main.js"></script>
 </body>
+
 </html>
