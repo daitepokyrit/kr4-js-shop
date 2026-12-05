@@ -8,7 +8,8 @@
     --accent-dark: #b84f32;
     --olive: #727b67;
     --max: 1200px;
-    --space: 1.25rem
+    --space: 1.25rem;
+    --header-height: 76px
 }
 
 * {
@@ -16,7 +17,8 @@
 }
 
 html {
-    scroll-behavior: smooth
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-height) + 1px)
 }
 
 body {
@@ -60,14 +62,15 @@ a {
 }
 
 .site-header {
-    position: relative;
+    position: sticky;
+    top: 0;
     z-index: 10;
     background: var(--paper);
     border-bottom: 1px solid #e8e5de
 }
 
 .header-inner {
-    min-height: 76px;
+    min-height: var(--header-height);
     display: flex;
     align-items: center;
     justify-content: space-between;
