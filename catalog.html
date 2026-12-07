@@ -36,47 +36,7 @@
             </div>
         </section>
         <section class="section-block">
-            <div class="container catalog-layout">
-                <aside class="filter-panel" aria-label="Фильтры каталога">
-                    <div class="filter-head">
-                        <h2>Фильтры</h2>
-                        <button type="button" class="reset-button" id="resetFilters">Сбросить</button>
-                    </div>
-                    <label class="field-label" for="productSearch">Поиск</label>
-                    <input class="field-control" id="productSearch" type="search" placeholder="Название или модель">
-                    <fieldset class="filter-group">
-                        <legend>Назначение</legend>
-                        <label><input type="checkbox" name="kind" value="городские"> Городские</label>
-                        <label><input type="checkbox" name="kind" value="беговые"> Беговые</label>
-                        <label><input type="checkbox" name="kind" value="классика"> Классика</label>
-                    </fieldset>
-                    <fieldset class="filter-group">
-                        <legend>Размер</legend>
-                        <div class="size-filter" id="sizeFilters">
-                            <button type="button" data-size="38">38</button>
-                            <button type="button" data-size="39">39</button>
-                            <button type="button" data-size="40">40</button>
-                            <button type="button" data-size="41">41</button>
-                            <button type="button" data-size="42">42</button>
-                            <button type="button" data-size="43">43</button>
-                        </div>
-                    </fieldset>
-                    <label class="field-label" for="sortBy">Сортировка</label>
-                    <select class="field-control" id="sortBy">
-                        <option value="popular">Популярные</option>
-                        <option value="price-up">Сначала дешевле</option>
-                        <option value="price-down">Сначала дороже</option>
-                        <option value="name">По названию</option>
-                    </select>
-                </aside>
-                <div class="catalog-results">
-                    <div class="catalog-toolbar">
-                        <p id="resultsCount" aria-live="polite">Загружаем каталог…</p>
-                        <span>Цены указаны для учебного макета</span>
-                    </div>
-                    <div class="product-grid" data-catalog></div>
-                </div>
-            </div>
+            <div class="container catalog-layout" data-react-catalog></div>
         </section>
     </main>
     <footer class="site-footer">
@@ -104,6 +64,7 @@
         </div>
     </footer>
     <script defer src="js/data.js?v=go-catalog-1"></script>
-    <script defer src="js/main.js?v=go-catalog-1"></script>
+    <script defer src="js/legacy.js?v=react-1"></script>
+    <script defer src="js/react-app.js?v=react-1"></script>
 </body>
 </html>

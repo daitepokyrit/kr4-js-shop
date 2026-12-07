@@ -108,9 +108,7 @@ func main() {
 
 	mux.Handle("GET /css/", http.FileServer(http.Dir(".")))
 	mux.Handle("GET /images/", http.FileServer(http.Dir(".")))
-	mux.HandleFunc("GET /js/main.js", func(w http.ResponseWriter, r *http.Request) {
-		http.ServeFile(w, r, "js/main.js")
-	})
+	mux.Handle("GET /js/", http.FileServer(http.Dir(".")))
 	for _, page := range []string{"index.html", "catalog.html", "product.html", "cart.html", "order.html", "about.html", "contacts.html", "account.html"} {
 		mux.HandleFunc("GET /"+page, func(w http.ResponseWriter, r *http.Request) {
 			http.ServeFile(w, r, page)
