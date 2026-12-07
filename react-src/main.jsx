@@ -49,15 +49,24 @@ function ProductPrice({ product }) {
   return <span className="product-price"><strong>{money(price(product))}</strong>{product.discountPercent > 0 && <><s className="product-price-original"><span className="sr-only">Исходная цена: </span>{money(product.price)}</s><span className="product-price-discount">−{product.discountPercent}%</span></>}</span>;
 }
 
+function Icon({ name }) {
+  const paths = {
+    heart: <path d="M20.8 8.1c0 4.4-8.8 10-8.8 10s-8.8-5.6-8.8-10a5 5 0 0 1 8.8-3.2 5 5 0 0 1 8.8 3.2Z" />,
+    compare: <><rect x="3.5" y="5" width="7" height="14" rx="1.5" /><rect x="13.5" y="5" width="7" height="14" rx="1.5" /><path d="M7 9h0m10 6h0" strokeLinecap="round" strokeWidth="2.5" /></>,
+    eye: <><path d="M2.5 12s3.5-5.5 9.5-5.5 9.5 5.5 9.5 5.5-3.5 5.5-9.5 5.5S2.5 12 2.5 12Z" /><circle cx="12" cy="12" r="2.5" /></>
+  };
+  return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">{paths[name]}</svg>;
+}
+
 function ProductActions({ product, onQuickView }) {
   const favorites = useStored(FAVORITES_KEY);
   const compare = useStored(COMPARE_KEY);
   const saved = favorites.includes(product.id);
   const comparing = compare.includes(product.id);
   return <div className="react-product-actions">
-    <button type="button" className={`react-icon-button ${saved ? 'is-selected' : ''}`} aria-pressed={saved} aria-label={`${saved ? 'Убрать из избранного' : 'В избранное'}: ${product.name}`} onClick={() => toggleId(FAVORITES_KEY, product.id)}>{saved ? '♥' : '♡'}</button>
-    <button type="button" className={`react-compare-button ${comparing ? 'is-selected' : ''}`} aria-pressed={comparing} onClick={() => toggleId(COMPARE_KEY, product.id, 3)}>{comparing ? 'В сравнении ✓' : 'Сравнить'}</button>
-    {onQuickView && <button className="round-link quick-view" type="button" onClick={() => onQuickView(product)} aria-label={`Быстрый просмотр ${product.name}`}>⌕</button>}
+    <button type="button" className={`react-icon-button ${saved ? 'is-selected' : ''}`} aria-pressed={saved} aria-label={`${saved ? 'Убрать из избранного' : 'В избранное'}: ${product.name}`} title={saved ? 'Убрать из избранного' : 'В избранное'} onClick={() => toggleId(FAVORITES_KEY, product.id)}><Icon name="heart" /></button>
+    <button type="button" className={`react-compare-button ${comparing ? 'is-selected' : ''}`} aria-pressed={comparing} aria-label={`${comparing ? 'Убрать из сравнения' : 'Сравнить'}: ${product.name}`} onClick={() => toggleId(COMPARE_KEY, product.id, 3)}><Icon name="compare" /><span>{comparing ? 'В сравнении' : 'Сравнить'}</span></button>
+    {onQuickView && <button className="react-icon-button react-quick-view" type="button" onClick={() => onQuickView(product)} aria-label={`Быстрый просмотр ${product.name}`} title="Быстрый просмотр"><Icon name="eye" /></button>}
   </div>;
 }
 

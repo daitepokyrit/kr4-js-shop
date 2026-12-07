@@ -1468,12 +1468,17 @@ a {
 }
 
 /* React: избранное, сравнение и новые инструменты выбора */
-.react-product-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px }
-.react-icon-button, .react-compare-button, .react-share, .react-remove { border: 1px solid var(--line); background: #fff; color: var(--ink); cursor: pointer }
-.react-icon-button { width: 36px; height: 36px; border-radius: 50%; font-size: 1.35rem; line-height: 1 }
-.react-compare-button { min-height: 36px; padding: 6px 10px; border-radius: 18px; font: inherit; font-size: .76rem }
+.react-product-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px }
+.react-icon-button, .react-compare-button, .react-share, .react-remove { border: 1px solid var(--line); background: #fff; color: var(--ink); cursor: pointer; transition: background-color .18s, border-color .18s, color .18s, transform .18s }
+.react-icon-button, .react-compare-button { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; border-radius: 999px; font: inherit; font-size: .78rem; font-weight: 700 }
+.react-icon-button { flex: 0 0 40px; width: 40px; padding: 0 }
+.react-compare-button { gap: 8px; padding: 0 14px; white-space: nowrap }
+.react-icon-button svg, .react-compare-button svg { display: block; width: 19px; height: 19px; flex: none }
+.react-compare-button svg { width: 18px; height: 18px }
+.react-icon-button:hover, .react-compare-button:hover { border-color: var(--ink); transform: translateY(-2px) }
 .react-icon-button.is-selected, .react-compare-button.is-selected { border-color: var(--ink); background: var(--ink); color: #fff }
-.react-product-actions .round-link { margin-left: auto; cursor: pointer; background: #fff }
+.react-icon-button.is-selected svg { fill: currentColor }
+.react-quick-view { margin-left: auto }
 .react-search { position: relative }
 .react-suggestions { position: absolute; top: 100%; left: 0; right: 0; z-index: 8; padding: 4px; border: 1px solid var(--line); background: #fff; box-shadow: 0 12px 30px #1d292020 }
 .react-suggestions button { display: block; width: 100%; padding: 10px; border: 0; background: #fff; text-align: left; cursor: pointer }
